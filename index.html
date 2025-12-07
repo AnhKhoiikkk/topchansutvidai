@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Top Chân Sút Vĩ Đại Nhất Thế Giới</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+    <div class="logo">⚽ Huyền Thoại Sân Cỏ</div>
+
+    <ul class="menu">
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#top">Top 7 cầu thủ</a></li>
+    </ul>
+
+    <div class="auth">
+        <span id="userLabel"></span>
+        <button onclick="openLogin()">Đăng nhập</button>
+        <button onclick="logout()" class="logout">Đăng xuất</button>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h1>Top 7 Chân Sút Vĩ Đại Nhất Thế Giới</h1>
+    <p>Vinh danh những huyền thoại ghi bàn làm rung chuyển lịch sử bóng đá thế giới</p>
+</section>
+
+<!-- ===== DANH SÁCH CẦU THỦ ===== -->
+<section class="players" id="top">
+
+    <!-- TOP 1 -->
+    <div class="player-card highlight">
+        <div class="rank">#1</div>
+        <img src="https://assets.manutd.com/AssetPicker/images/0/0/10/126/687707/Legends-Profile_Cristiano-Ronaldo1523460877263.jpg">
+        <h3>Cristiano Ronaldo</h3>
+        <p>Hơn 880 bàn thắng – 5 Quả bóng vàng – Cầu thủ ghi bàn nhiều nhất lịch sử bóng đá.</p>
+        <p>
+            Cristiano Ronaldo là biểu tượng lớn nhất của nghị lực, kỷ luật và khát khao chiến thắng.
+            Anh chinh phục mọi giải đấu từ Anh, Tây Ban Nha, Ý đến đấu trường quốc tế. Ronaldo không chỉ
+            là một cầu thủ, anh là nguồn cảm hứng cho hàng triệu người yêu bóng đá trên toàn thế giới.
+        </p>
+    </div>
+
+    <!-- TOP 2 -->
+    <div class="player-card">
+        <div class="rank">#2</div>
+        <img src="https://ichef.bbci.co.uk/ace/standard/2560/cpsprodpb/1625/live/70a8aeb0-d105-11f0-a4c7-5dbeb8de769b.jpg">
+        <h3>Lionel Messi</h3>
+        <p>Hơn 830 bàn – 8 Quả bóng vàng – Thiên tài bóng đá Argentina.</p>
+    </div>
+
+    <!-- TOP 3 -->
+    <div class="player-card">
+        <div class="rank">#3</div>
+        <img src="https://cafebiz.cafebizcdn.vn/162123310254002176/2022/12/5/photo-1-167020697859780343246-1670210445565-167021044587230205777-1670215678781-1670215679050418535788.jpg">
+        <h3>Pelé</h3>
+        <p>Huyền thoại Brazil – 3 lần vô địch World Cup – Biểu tượng bất tử.</p>
+    </div>
+
+    <!-- TOP 4 -->
+    <div class="player-card">
+        <div class="rank">#4</div>
+        <img src="https://nld.mediacdn.vn/291774122806476800/2021/8/16/ilugfjygh-1629047195669766722000.jpg">
+        <h3>Gerd Müller</h3>
+        <p>Sát thủ vòng cấm vĩ đại nhất lịch sử bóng đá Đức.</p>
+    </div>
+
+    <!-- TOP 5 -->
+    <div class="player-card">
+        <div class="rank">#5</div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ibrahimovic_4_wikicommons.jpg/250px-Ibrahimovic_4_wikicommons.jpg">
+        <h3>Zlatan Ibrahimović</h3>
+        <p>Phong cách ngạo nghễ – Kỹ thuật và sức mạnh vượt trội.</p>
+    </div>
+
+    <!-- TOP 6 -->
+    <div class="player-card">
+        <div class="rank">#6</div>
+        <img src="https://img.fcbayern.com/image/upload/f_auto/q_auto/t_cms-1x1-seo/v1641585912/cms/public/images/fcbayern-com/homepage/saison-21-22/Galerien/Spiele/FCB-BMG/07_FCBBMG_070122_DON.jpg">
+        <h3>Robert Lewandowski</h3>
+        <p>Chân sút ổn định bậc nhất châu Âu suốt hơn 1 thập kỷ.</p>
+    </div>
+
+    <!-- TOP 7 -->
+    <div class="player-card">
+        <div class="rank">#7</div>
+        <img src="https://i.pinimg.com/1200x/a1/cf/ac/a1cfac269039394821bdb8b764e379b1.jpg">
+        <h3>Ronaldo Nazário</h3>
+        <p>“Người ngoài hành tinh” – Huyền thoại bóng đá Brazil.</p>
+    </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>Thắc mắc nhớ liên hệ Anh Khoa 12A4 | THPT Hoàng Diệu</p>
+</footer>
+
+<!-- ===== MODAL ĐĂNG NHẬP ===== -->
+<div class="modal" id="loginModal">
+    <div class="login-box">
+        <h2>Đăng nhập</h2>
+        <input id="username" placeholder="Tên đăng nhập">
+        <input type="password" placeholder="Mật khẩu">
+        <button onclick="login()">Đăng nhập</button>
+        <button onclick="closeLogin()" class="close">Đóng</button>
+    </div>
+</div>
+
+<script>
+function openLogin(){
+    document.getElementById("loginModal").style.display="flex";
+}
+
+function closeLogin(){
+    document.getElementById("loginModal").style.display="none";
+}
+
+function login(){
+    let user = document.getElementById("username").value;
+    if(user){
+        localStorage.setItem("user", user);
+        document.getElementById("userLabel").innerText = "Xin chào, " + user;
+        closeLogin();
+    }
+}
+
+function logout(){
+    localStorage.removeItem("user");
+    document.getElementById("userLabel").innerText = "";
+    alert("Đã đăng xuất!");
+}
+
+window.onload = function(){
+    let user = localStorage.getItem("user");
+    if(user){
+        document.getElementById("userLabel").innerText = "Xin chào, " + user;
+    }
+}
+</script>
+
+</body>
+</html>
